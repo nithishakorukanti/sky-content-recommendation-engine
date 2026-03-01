@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+*.ipynb_checkpoints/
+.pytest_cache/
+coverage/
+node_modules/
